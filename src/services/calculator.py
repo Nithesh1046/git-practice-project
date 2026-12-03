@@ -1,8 +1,8 @@
-def add(a, b):
+def add_numbers(a, b):
     return a + b
 
 
-def subtract(a, b):
+def subtract_numbers(a, b):
     return a - b
 
 
