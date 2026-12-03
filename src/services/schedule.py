@@ -1,2 +1,2 @@
 def get_cooking_team(day):
-    return f"Cooking team for {day}: Alice and Bob."
+    return f"Assigned cooks for {day}: John and Mary."
