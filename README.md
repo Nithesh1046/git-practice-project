@@ -24,3 +24,5 @@ python -m src.main
 python -m unittest discover -s tests -v
 
 ## Rules set added
+
+Make remote repo to public and now ruleset has to be activated
