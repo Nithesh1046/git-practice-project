@@ -22,3 +22,5 @@ python -m src.main
 ## Run Tests
 
 python -m unittest discover -s tests -v
+
+## Rules set added
